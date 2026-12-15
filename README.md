@@ -1,2 +1,15 @@
 # mytrader-data
-Insider signal scores file read by the mytrader QuantConnect backtest
+
+Public data files read by the mytrader QuantConnect backtest. QuantConnect's free plan can
+only load custom data from a public web address, so this repository holds just that data.
+The strategy code stays in a separate private repository.
+
+| File | What | Built by |
+|---|---|---|
+| `signal_insider_qc.csv` | Monthly insider-buying score (signal S3) per US ticker, from SEC Form 4 filings | `scripts/build_insider_score.py` in the main repo |
+
+Columns of `signal_insider_qc.csv`: `usable_from` (first trading day the score may be used),
+`ticker`, `score` (opportunistic insider buyers), `score_with_unknown` (also buyers without three
+years of trading history). Source data: SEC Insider Transactions Data Sets (public).
+
+Not investment advice.
