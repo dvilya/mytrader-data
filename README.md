@@ -7,6 +7,7 @@ The strategy code stays in a separate private repository.
 | File | What | Built by |
 |---|---|---|
 | `signal_insider_qc.csv` | Monthly insider-buying score (signal S3) per US ticker, from SEC Form 4 filings | `scripts/build_insider_score.py` in the main repo |
+| `insider_events_qc.csv` | Insider-buying events 2016-2021 (`usable_from,ticker,kind`; kind o = opportunistic, u = unknown history) for the decay study | `scripts/build_insider_events.py` |
 
 Columns of `signal_insider_qc.csv`: `usable_from` (first trading day the score may be used),
 `ticker`, `score` (opportunistic insider buyers), `score_with_unknown` (also buyers without three
