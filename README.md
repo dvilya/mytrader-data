@@ -18,3 +18,5 @@ Columns of `signal_insider_qc.csv`: `usable_from` (first trading day the score m
 years of trading history). Source data: SEC Insider Transactions Data Sets (public).
 
 Not investment advice.
+| `signal_short_qc_d2.csv`, `signal_best_ideas_qc_d2.csv` | S4 / S5, 2016-2021, every filing usable 2 trading days later (+2 day delay test, M5.2 / M5.4 rule 3) | `scripts/build_m5_files.py` |
+| `signal_short_qc_holdout_1.csv`, `_2.csv`, `signal_best_ideas_qc_holdout.csv` | S4 / S5 scores usable 2021-12-01 to 2026-11-30, for the one-time held-out test (M5.3). S4 comes in two parts so each fits QC's 10-second download | `scripts/build_m5_files.py` |
